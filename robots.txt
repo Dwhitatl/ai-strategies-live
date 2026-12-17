@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://Dwhitatl.github.io/ai-strategies-live/sitemap.xml
+Sitemap: https://www.aistrategiesllc.com/sitemap.xml
